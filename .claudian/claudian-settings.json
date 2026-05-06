@@ -62,7 +62,7 @@
   "savedProviderThinkingBudget": {
     "claude": "high"
   },
-  "lastCustomModel": "Qwen/Qwen3.6-27B",
+  "lastCustomModel": "deepseek-v4-flash",
   "maxTabs": 3,
   "tabBarPosition": "input",
   "enableAutoScroll": true,

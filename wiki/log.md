@@ -1,10 +1,20 @@
 # 操作日志
 
 ## [2026-05-06] ingest | 摄入 Graphic Design Patterns 创建型模式系列文章（6 篇）
-- **变更**: 新增 [[摘要-graphic-design-patterns-overview]], [[摘要-graphic-design-patterns-simple-factory]], [[摘要-graphic-design-patterns-factory-method]], [[摘要-graphic-design-patterns-abstract-factory]], [[摘要-graphic-design-patterns-builder]], [[摘要-graphic-design-patterns-singleton]]; 新增 [[CreationalPatterns]], [[SimpleFactoryPattern]], [[FactoryMethodPattern]], [[AbstractFactoryPattern]], [[BuilderPattern]], [[SingletonPattern]]; 更新 [[index.md]]
+- **变更**: 新增 [[摘要-创建型模式概述]], [[摘要-简单工厂模式]], [[摘要-工厂方法模式]], [[摘要-抽象工厂模式]], [[摘要-建造者模式]], [[摘要-单例模式]]; 新增 [[创建型模式]], [[简单工厂模式]], [[工厂方法模式]], [[抽象工厂模式]], [[建造者模式]], [[单例模式]]; 更新 [[index.md]]
 - **冲突**: 无
 - **说明**: 从 design-patterns.readthedocs.io 剪藏的 6 篇创建型模式文章全部摄入完成。16 张在线图片已下载至 assets/ 目录。代码示例（C++）完整保留。
 
 ## [2026-05-06] lint | 修复 1 个未同步索引和 1 个孤儿页面
-- **变更**: 更新 [[index.md]]（新增 [[摘要-创建型模式]] 注册条目）；更新 [[CreationalPatterns]]（新增关联连接）
+- **变更**: 更新 [[index.md]]（新增 [[摘要-创建型模式]] 注册条目）；更新 [[创建型模式]]（新增关联连接）
 - **结果**: 孤儿页面 [[摘要-创建型模式]] 已通过注册到 index 和建立双向链接修复
+
+## [2026-05-06] ingest | 摄入 Graphic Design Patterns 结构型模式系列文章（7 篇）
+- **变更**: 新增 [[摘要-结构型模式]], [[摘要-适配器模式]], [[摘要-桥接模式]], [[摘要-装饰模式]], [[摘要-外观模式]], [[摘要-享元模式]], [[摘要-代理模式]]; 新增 [[结构型模式]], [[适配器模式]], [[桥接模式]], [[装饰模式]], [[外观模式]], [[享元模式]], [[代理模式]]; 更新 [[index.md]]
+- **冲突**: 无
+- **说明**: 从 design-patterns.readthedocs.io 剪藏的 1 篇结构型模式总览 + 6 篇具体模式文章全部摄入完成。21 张在线图片已下载至 assets/ 目录。C++ 代码示例完整保留。
+
+## [2026-05-06] sync | 统一 wiki 文档标题名称为中文风格 + 重命名文件为中文
+- **变更**: (1) 13 个概念页面 title 字段 English→中文；(2) 6 个旧来源页面 title 字段→中文；(3) 19 个 .md 文件重命名为中文文件名；(4) 全库所有 [[wikilink]] 引用同步更新
+- **现存文件**: 27 个页面全部为中文文件名（concepts/13 + sources/14）
+- **状态**: 零死链，零断裂
