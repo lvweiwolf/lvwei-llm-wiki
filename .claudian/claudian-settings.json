@@ -1,8 +1,8 @@
 {
   "userName": "lvwei",
   "permissionMode": "yolo",
-  "model": "deepseek-ai/DeepSeek-V3.2",
-  "thinkingBudget": "off",
+  "model": "deepseek-v4-flash",
+  "thinkingBudget": "high",
   "effortLevel": "high",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
@@ -13,7 +13,9 @@
   "persistentExternalContextPaths": [],
   "sharedEnvironmentVariables": "",
   "envSnippets": [],
-  "customContextLimits": {},
+  "customContextLimits": {
+    "deepseek-v4-flash": 1000000
+  },
   "keyboardNavigation": {
     "scrollUpKey": "w",
     "scrollDownKey": "s",
@@ -32,8 +34,8 @@
       "enableSonnet1M": false,
       "customModels": "",
       "lastModel": "haiku",
-      "environmentVariables": "ANTHROPIC_API_KEY=sk-lwsvuynidyotxyplylqftnhgynbltyffwovzrhpckktkoglh\nANTHROPIC_BASE_URL=https://api.siliconflow.cn/\nANTHROPIC_MODEL=deepseek-ai/DeepSeek-V3.2",
-      "environmentHash": "ANTHROPIC_BASE_URL=https://api.siliconflow.cn/|ANTHROPIC_MODEL=deepseek-ai/DeepSeek-V3.2"
+      "environmentVariables": "ANTHROPIC_API_KEY=sk-68968b587b35478daaf685183f514e24\nANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic\nANTHROPIC_MODEL=deepseek-v4-flash",
+      "environmentHash": "ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic|ANTHROPIC_MODEL=deepseek-v4-flash"
     },
     "codex": {
       "enabled": false,
@@ -51,16 +53,16 @@
   },
   "settingsProvider": "claude",
   "savedProviderModel": {
-    "claude": "deepseek-ai/DeepSeek-V3.2"
+    "claude": "deepseek-v4-flash"
   },
   "savedProviderEffort": {
     "claude": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderThinkingBudget": {
-    "claude": "off"
+    "claude": "high"
   },
-  "lastCustomModel": "Pro/moonshotai/Kimi-K2.6",
+  "lastCustomModel": "Qwen/Qwen3.6-27B",
   "maxTabs": 3,
   "tabBarPosition": "input",
   "enableAutoScroll": true,
